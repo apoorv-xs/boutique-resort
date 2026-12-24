@@ -283,6 +283,14 @@ export function BoutiqueResortApp() {
           <span>{houseConfig.houseName}</span>
           <span>{houseConfig.email}</span>
           <span>Direct Reservations · Best Rate Guaranteed</span>
+          <a
+            href="https://apoorv-xs.vercel.app/sprint"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "inherit", opacity: 0.72, textDecoration: "none" }}
+          >
+            Built by Apoorv A S | 48h build
+          </a>
         </div>
       </footer>
 
